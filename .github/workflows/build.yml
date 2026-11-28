@@ -30,8 +30,8 @@ env:
   API: https://api.myriadclient.dev
   SUBMISSION: ${{ inputs.submission }}
   # Myriad's Gradle plugin jar (the signer), from maven.myriadclient.dev. Bump both together.
-  SIGNER_VERSION: '2.13.0'
-  SIGNER_SHA256: '92fc652d3459dc7826e24e1a62109d0c927942e140172d47515d127dad9a1648'
+  SIGNER_VERSION: '2.13.1'
+  SIGNER_SHA256: '0c8929e631797ed96549a6518689831f4fc8a88f489fc37977e0259a08035cfc'
 
 jobs:
   prepare:
